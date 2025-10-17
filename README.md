@@ -1,0 +1,2 @@
+# Coddly
+Niggarly and crazy with a s0ice of madness it's amazing and creative and open minded and sweethskbjbdjdndjdndhdksonrhnalkqpdubelsbmcpoijjriiiiindochanonf8apn2i4ià7402bxuß73ksbsjndjbiupyogsogslgdlhdpyzlgdhdhsgdhdlhhdmgkrgi58foogi5jf8f4jdj7vah2g7lcjs5kckd8hs6dbkdyhvjvjdifkshxydlkvslhsyozpgigdlhsogcjhldufk
